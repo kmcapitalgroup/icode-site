@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=20261127">
+  <link rel="stylesheet" href="assets/style.css?v=20261202">
   <script>
     document.documentElement.classList.add('js');
     // Visiteur sans français dans ses langues : version anglaise, sauf choix explicite.
@@ -41,6 +41,7 @@
       <a href="#terminal">Terminal</a>
       <a href="#git">Git</a>
       <a href="#ia">IA</a>
+      <a href="#tarifs">Tarifs</a>
       <a href="#faq">FAQ</a>
     </nav>
     <a class="lang" onclick="try{localStorage.setItem('icode-lang','en')}catch(e){}" href="en/" hreflang="en" lang="en" title="English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9s1.3-6.3 3.8-9z"/></svg>EN</a>
@@ -322,7 +323,7 @@ Build complete! <span class="d">(2.84s)</span>
         <div class="feature-text reveal">
           <span class="eyebrow">L’IA, si tu veux</span>
           <h2>Ton IA.<br><span class="gradient-text">Ton choix. Ou aucune.</span></h2>
-          <p class="lead">iCode embarque l’IA d’Apple, directement sur ton Mac : incluse, privée, sans clé. Ou branche Claude, ChatGPT, Gemini, Mistral ou ton propre serveur. L’agent lit et modifie tes fichiers, et tu valides chaque changement.</p>
+          <p class="lead">iCode embarque l’IA d’Apple, directement sur ton Mac : incluse, privée, sans clé. Avec Pro, branche Claude, ChatGPT, Gemini, Mistral ou ton propre serveur. L’agent lit et modifie tes fichiers, et tu valides chaque changement.</p>
           <ul class="checks">
             <li>Dicte ta demande à la voix, l’agent s’occupe du reste</li>
             <li>Rien ne part vers une IA en ligne sans ton accord, révocable dans les Réglages</li>
@@ -334,12 +335,12 @@ Build complete! <span class="d">(2.84s)</span>
         <div class="reveal">
           <div class="providers">
             <div class="provider"><span class="mark" style="background:linear-gradient(135deg,#FF9F0A,#FF375F 45%,#BF5AF2 75%,#0A84FF)"><svg viewBox="0 0 24 24" width="17" height="17" fill="#fff" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span><div><strong>IA d’Apple</strong><small>sur le Mac · incluse</small></div><span class="state">Activée</span></div>
-            <div class="provider"><span class="mark" style="background:#D97757">C</span><div><strong>Claude</strong><small>Anthropic · ta clé</small></div><span class="state">Clé valide</span></div>
-            <div class="provider"><span class="mark" style="background:#10A37F">G</span><div><strong>ChatGPT</strong><small>OpenAI · ta clé</small></div><span class="state off">Ajouter une clé</span></div>
-            <div class="provider"><span class="mark" style="background:linear-gradient(135deg,#4285F4,#9B72CB)">G</span><div><strong>Gemini</strong><small>Google · ta clé</small></div><span class="state off">Ajouter une clé</span></div>
-            <div class="provider"><span class="mark" style="background:#FA520F">M</span><div><strong>Mistral</strong><small>Mistral AI · ta clé</small></div><span class="state off">Ajouter une clé</span></div>
-            <div class="provider"><span class="mark" style="background:#6467F2">O</span><div><strong>OpenRouter</strong><small>des centaines de modèles</small></div><span class="state off">Ajouter une clé</span></div>
-            <div class="provider"><span class="mark" style="background:#3a4150">⚙</span><div><strong>Ton serveur</strong><small>compatible OpenAI</small></div><span class="state off">Configurer</span></div>
+            <div class="provider"><span class="mark" style="background:#D97757">C</span><div><strong>Claude</strong><small>Anthropic · Pro</small></div><span class="state">Clé valide</span></div>
+            <div class="provider"><span class="mark" style="background:#10A37F">G</span><div><strong>ChatGPT</strong><small>OpenAI · Pro</small></div><span class="state off">Ajouter une clé</span></div>
+            <div class="provider"><span class="mark" style="background:linear-gradient(135deg,#4285F4,#9B72CB)">G</span><div><strong>Gemini</strong><small>Google · Pro</small></div><span class="state off">Ajouter une clé</span></div>
+            <div class="provider"><span class="mark" style="background:#FA520F">M</span><div><strong>Mistral</strong><small>Mistral AI · Pro</small></div><span class="state off">Ajouter une clé</span></div>
+            <div class="provider"><span class="mark" style="background:#6467F2">O</span><div><strong>OpenRouter</strong><small>des centaines de modèles · Pro</small></div><span class="state off">Ajouter une clé</span></div>
+            <div class="provider"><span class="mark" style="background:#3a4150">⚙</span><div><strong>Ton serveur</strong><small>compatible OpenAI · Pro</small></div><span class="state off">Configurer</span></div>
           </div>
           <div class="ai-off"><span class="toggle" aria-hidden="true"></span>Pas d’IA ? Rien ne change : l’éditeur, le terminal et Git restent complets.</div>
         </div>
@@ -347,7 +348,7 @@ Build complete! <span class="d">(2.84s)</span>
 
       <div class="feature reverse" id="donnees">
         <div class="feature-text reveal">
-          <span class="eyebrow">Bases de données</span>
+          <span class="eyebrow">Bases de données · Pro</span>
           <h2>Tes données,<br>à portée de requête.</h2>
           <p class="lead">Ouvre tes bases SQLite et SwiftData, ou tes serveurs PostgreSQL et MySQL. Parcours les tables, écris ton SQL, et laisse l’IA le faire pour toi.</p>
           <ul class="checks">
@@ -391,6 +392,59 @@ Affiche    <span class="n">19.00</span></pre>
     </div>
   </section>
 
+  <!-- Tarifs -->
+  <section id="tarifs" class="alt">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Tarifs</span>
+        <h2>L’éditeur est gratuit.<br><span class="gradient-text">Pro va plus loin.</span></h2>
+        <p class="lead">Code dans tous les langages sans payer. Une licence Pro débloque le terminal et l’exécution, Git en réseau, toutes les IA et les bases de données.</p>
+      </div>
+      <div class="pricing">
+        <div class="plan reveal">
+          <h3>Gratuit</h3>
+          <div class="price">0 €</div>
+          <div class="price-note">Pour toujours, sans compte</div>
+          <ul>
+            <li>Éditeur complet pour plus de 35 langages</li>
+            <li>Complétion, navigation, refactoring et diagnostics</li>
+            <li>Aperçu SwiftUI en direct</li>
+            <li>Git local : commits, branches, historique</li>
+            <li>IA d’Apple sur le Mac</li>
+          </ul>
+          <a class="btn btn-ghost" href="mac/">Télécharger iCode</a>
+        </div>
+        <div class="plan featured reveal">
+          <span class="badge">RECOMMANDÉ</span>
+          <h3>Pro</h3>
+          <div class="price">49 € <small>/ an</small></div>
+          <div class="price-note">Pour 2 Mac · soit 4,08 € par mois</div>
+          <ul>
+            <li>Tout ce qui est inclus dans Gratuit</li>
+            <li>Terminal intégré et bouton ▶︎ Exécuter</li>
+            <li>Simulateur iPhone et iPad via Xcode</li>
+            <li>Clone, pull, push, publication et pull requests</li>
+            <li>Claude, ChatGPT, Gemini, Mistral et ton serveur</li>
+            <li>Bases de données SQLite, PostgreSQL et MySQL</li>
+          </ul>
+          <a class="btn btn-primary" data-buy="pro" data-ready="Acheter Pro" href="#tarifs" aria-disabled="true"><span class="lbl">Bientôt disponible</span></a>
+        </div>
+        <div class="plan reveal">
+          <h3>Business</h3>
+          <div class="price">129 € <small>/ an</small></div>
+          <div class="price-note">Pour 5 Mac · pour les équipes</div>
+          <ul>
+            <li>Tout ce qui est inclus dans Pro</li>
+            <li>Une licence pour 5 Mac</li>
+            <li>Facture au nom de ton entreprise</li>
+          </ul>
+          <a class="btn btn-ghost" data-buy="business" data-ready="Acheter Business" href="#tarifs" aria-disabled="true"><span class="lbl">Bientôt disponible</span></a>
+        </div>
+      </div>
+      <p class="pricing-foot">Prix TTC. Licence annuelle vendue par KM Capital sur kmcpg.net. Avec ta propre clé, l’usage d’une IA en ligne est facturé par le fournisseur que tu choisis.</p>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section id="faq">
     <div class="wrap">
@@ -426,6 +480,10 @@ Affiche    <span class="n">19.00</span></pre>
         <details class="reveal">
           <summary>Quelle configuration faut-il ?</summary>
           <p>Un Mac sous macOS 14 Sonoma ou plus récent, Apple silicon ou Intel. Xcode n’est utile que pour compiler des apps iPhone, iPad ou Mac ; pour les autres langages, iCode utilise les outils déjà installés sur ton Mac.</p>
+        </details>
+        <details class="reveal">
+          <summary>Combien coûte iCode ?</summary>
+          <p>L’éditeur est gratuit, sans compte. La licence Pro coûte 49 € par an pour 2 Mac, et la licence Business 129 € par an pour 5 Mac. Elles débloquent le terminal et l’exécution, Git en réseau et les pull requests, toutes les IA et les bases de données. Les licences sont vendues par KM Capital sur kmcpg.net.</p>
         </details>
       </div>
     </div>
@@ -471,7 +529,7 @@ Affiche    <span class="n">19.00</span></pre>
     ]
   };
 </script>
-<script src="assets/site.js?v=20261127" defer></script>
-<script src="assets/demo.js?v=20261127" defer></script>
+<script src="assets/site.js?v=20261202" defer></script>
+<script src="assets/demo.js?v=20261202" defer></script>
 </body>
 </html>

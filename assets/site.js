@@ -26,6 +26,9 @@
     var lbl = a.querySelector('.lbl');
     if (lbl && a.dataset.ready) lbl.textContent = a.dataset.ready;
   };
+  // Achat des licences sur kmcpg.net : renseigner les liens pour activer les boutons [data-buy].
+  var BUY = { pro: '', business: '' };
+  document.querySelectorAll('a[data-buy]').forEach(function (a) { if (BUY[a.dataset.buy]) ready(a, BUY[a.dataset.buy]); });
   var dmg = document.querySelectorAll('a[data-dmg]');
   if (dmg.length && window.fetch) {
     fetch('https://api.github.com/repos/kmcapitalgroup/icode-site/releases?per_page=30').then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
